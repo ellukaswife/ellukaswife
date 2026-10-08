@@ -10,7 +10,7 @@
 
 ![](https://files.catbox.moe/wwgs14.gif) ✧   **Pony Town** 
 
-I'm always open to *c+h* / w2i !!  ₊⊹݂
+I'm always open to *c+h* / w2i !! ₊⊹݂ I will always put *dni* if i dont wanna be interacted with
 
 feel free to interact I am super lonely and need friends !! Feel free to yap to me just be aware I only go on pony town to afk so I might not always respond.
 
