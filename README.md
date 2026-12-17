@@ -1,14 +1,14 @@
-![](https://files.catbox.moe/9y5tjq.jpg)
+![](https://i.postimg.cc/LXWqygBK/pink.png)
 𔓕˚˖˙︵︵︵︵︵︵˙˖˚𔓕
 
 
 > [!CAUTION]
 >This user is a 	<ins>MENACE</ins> to society !! .  Ი︵𐑼 ˖ ֪ꮽ᱖
 
-![](https://files.catbox.moe/ti6g59.gif) _Jane ~ Rora_      ![](https://files.catbox.moe/amao13.gif)      artist / writer ![](https://files.catbox.moe/b7txs6.gif)
+![](https://files.catbox.moe/zrs10k.gif) _Jane ~ Rora_      ![](https://files.catbox.moe/xboje9.jpg)      artist / writer ![](https://files.catbox.moe/g0ygtz.gif)
 
 
-![](https://files.catbox.moe/wwgs14.gif) ✧   **Pony Town** 
+![](https://files.catbox.moe/ytrdv2.gif) ✧   **Pony Town** 
 
 I'm always open to *c+h* / w2i unless stated otherwise !! ₊⊹݂ 
 
